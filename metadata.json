@@ -1,0 +1,6 @@
+{
+  "name": "Kế hoạch bài dạy có tích hợp AI (Quyết định 3439/BGD)",
+  "description": "Hỗ trợ giáo viên xây dựng và tích hợp năng lực trí tuệ nhân tạo (AI) vào kế hoạch bài dạy theo Quyết định số 3439/QĐ-BGDĐT của Bộ Giáo dục và Đào tạo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

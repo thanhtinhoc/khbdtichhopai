@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Custom styling for AI integrated text highlighted parts */
+.ai-added {
+  color: #e11d48 !important; /* Premium crimson red */
+  background-color: #fff1f2; /* Soft lavender-rose tint for on-screen editor */
+  font-weight: 500;
+  border-bottom: 1px dashed #f43f5e;
+  padding-left: 2px;
+  padding-right: 2px;
+  border-radius: 4px;
+}
+
+/* Document styled viewing defaults */
+.workspace-editor {
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.workspace-editor h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin-top: 1.25rem;
+  margin-bottom: 0.5rem;
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 0.25rem;
+}
+
+.workspace-editor p {
+  margin-bottom: 0.625rem;
+}
+
+.workspace-editor ul, .workspace-editor ol {
+  margin-left: 1.5rem;
+  margin-bottom: 0.75rem;
+  list-style-type: disc;
+}
+
+.workspace-editor li {
+  margin-bottom: 0.25rem;
+}
+
+.workspace-editor table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.workspace-editor th, .workspace-editor td {
+  border: 1px solid #cbd5e1;
+  padding: 0.5rem;
+  font-size: 13px;
+}
+
+.workspace-editor th {
+  background-color: #f8fafc;
+  font-weight: 600;
+}
+
